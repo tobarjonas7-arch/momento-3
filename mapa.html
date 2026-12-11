@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mapa interactivo esquemático de municipios.">
+    <title>Mapa de municipios | AP5</title>
+    <link rel="stylesheet" href="styles/main.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">AP5 · Aulas</a>
+        <p class="header-note">Consulta de espacios y cursos</p>
+      </header>
+
+      <nav class="site-menu" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Disponibilidad</a></li>
+          <li><a href="index.html#cursos">Cursos</a></li>
+          <li><a href="mapa.html" aria-current="page">Mapa de municipios</a></li>
+        </ul>
+      </nav>
+
+      <main class="page-content">
+        <h1 class="page-heading">Mapa de municipios</h1>
+        <p class="page-intro">Pasa el cursor o usa el teclado para resaltar cada municipio.</p>
+
+        <figure class="map-panel">
+          <svg class="municipality-map" viewBox="0 0 700 480" role="img" aria-labelledby="map-title map-description">
+            <title id="map-title">Mapa esquemático de seis municipios</title>
+            <desc id="map-description">Seis áreas coloreadas que representan municipios de ejemplo. Enfoca o apunta a una forma para resaltarla.</desc>
+            <g>
+              <path class="municipality municipality--one" d="M75 65 205 45 250 128 198 205 91 188 50 126Z" tabindex="0" role="img" aria-label="Municipio 1">
+                <title>Municipio 1</title>
+              </path>
+              <path class="municipality municipality--two" d="m205 45 143 26 12 104-110 35-52-82Z" tabindex="0" role="img" aria-label="Municipio 2">
+                <title>Municipio 2</title>
+              </path>
+              <path class="municipality municipality--three" d="m348 71 127-12 75 82-66 89-124-55Z" tabindex="0" role="img" aria-label="Municipio 3">
+                <title>Municipio 3</title>
+              </path>
+              <path class="municipality municipality--four" d="m91 188 107 17 51 115-95 87-91-72-13-123Z" tabindex="0" role="img" aria-label="Municipio 4">
+                <title>Municipio 4</title>
+              </path>
+              <path class="municipality municipality--five" d="m250 210 110-35 124 55-20 112-116 64-99-86Z" tabindex="0" role="img" aria-label="Municipio 5">
+                <title>Municipio 5</title>
+              </path>
+              <path class="municipality municipality--six" d="m484 230 66-89 66 66 17 110-93 90-76-65Z" tabindex="0" role="img" aria-label="Municipio 6">
+                <title>Municipio 6</title>
+              </path>
+            </g>
+            <g class="map-label" aria-hidden="true">
+              <text x="140" y="130">Municipio 1</text>
+              <text x="290" y="130">Municipio 2</text>
+              <text x="470" y="155">Municipio 3</text>
+              <text x="135" y="300">Municipio 4</text>
+              <text x="350" y="290">Municipio 5</text>
+              <text x="575" y="290">Municipio 6</text>
+            </g>
+          </svg>
+          <figcaption class="map-disclaimer">
+            Representación esquemática para demostrar los estilos e interacción. Sustituye estas geometrías y nombres de ejemplo por la cartografía oficial del territorio del proyecto.
+          </figcaption>
+        </figure>
+      </main>
+
+      <footer class="site-footer">
+        <p>AP5 · Consulta de disponibilidad de aulas</p>
+      </footer>
+    </div>
+  </body>
+</html>

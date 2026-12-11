@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Consulta la disponibilidad semanal de aulas y la oferta de cursos.">
+    <title>Disponibilidad de aulas | AP5</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/availability.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">AP5 · Aulas</a>
+        <p class="header-note">Consulta de espacios y cursos</p>
+      </header>
+
+      <nav class="site-menu" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Disponibilidad</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="mapa.html">Mapa de municipios</a></li>
+        </ul>
+      </nav>
+
+      <main class="page-content">
+        <h1 class="page-heading">Disponibilidad de aulas</h1>
+        <p class="page-intro">
+          Revisa las franjas disponibles de lunes a sábado. La cuadrícula presenta
+          intervalos de una hora, desde las 06:00 hasta las 22:00.
+        </p>
+
+        <section class="panel" aria-labelledby="schedule-title">
+          <h2 class="section-heading" id="schedule-title">Aula 204 · Semana actual</h2>
+          <form class="filter-bar" id="availability-filter">
+            <div class="form-field">
+              <label for="status-filter">Estado</label>
+              <select id="status-filter" name="status">
+                <option value="all">Todos los estados</option>
+                <option value="free">Libre</option>
+                <option value="occupied">Ocupada</option>
+                <option value="maintenance">En mantenimiento</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="reservation-search">Buscar ficha (7 dígitos)</label>
+              <input id="reservation-search" name="search" type="search" pattern="[0-9]{7}" title="Ingresa una ficha de 7 dígitos." placeholder="1000001">
+            </div>
+            <button class="button" type="submit">Aplicar filtros</button>
+            <button type="reset">Limpiar</button>
+          </form>
+
+          <ul class="legend" aria-label="Leyenda de estados">
+            <li><span class="status-dot status-dot--free" aria-hidden="true"></span>Libre</li>
+            <li><span class="status-dot status-dot--occupied" aria-hidden="true"></span>Ocupada</li>
+            <li><span class="status-dot status-dot--maintenance" aria-hidden="true"></span>En mantenimiento</li>
+          </ul>
+
+          <div class="schedule-scroll" role="region" aria-label="Grilla semanal; desplázate horizontalmente para ver todos los días" tabindex="0">
+            <div class="schedule-grid" id="availability-grid" role="grid" aria-label="Disponibilidad semanal del aula 204"></div>
+          </div>
+          <p class="schedule-note">Cada celda representa una franja de una hora. En móvil puedes desplazar la grilla horizontalmente.</p>
+        </section>
+
+        <section class="section" id="cursos" aria-labelledby="courses-title">
+          <h2 class="section-heading" id="courses-title">Cursos programados</h2>
+          <div class="table-wrap">
+            <table class="course-table">
+              <thead>
+                <tr>
+                  <th scope="col">Curso</th>
+                  <th scope="col">Ficha</th>
+                  <th scope="col">Instructor</th>
+                  <th scope="col">Aula</th>
+                  <th scope="col">Horario</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Curso">Desarrollo de software</td>
+                  <td data-label="Ficha">1000001</td>
+                  <td data-label="Instructor">Laura Gómez</td>
+                  <td data-label="Aula">204</td>
+                  <td data-label="Horario">Lunes, 08:00–10:00</td>
+                </tr>
+                <tr>
+                  <td data-label="Curso">Análisis de datos</td>
+                  <td data-label="Ficha">1000002</td>
+                  <td data-label="Instructor">Andrés Ruiz</td>
+                  <td data-label="Aula">204</td>
+                  <td data-label="Horario">Martes, 11:00–12:00</td>
+                </tr>
+                <tr>
+                  <td data-label="Curso">Diseño de interfaces</td>
+                  <td data-label="Ficha">1000003</td>
+                  <td data-label="Instructor">María Torres</td>
+                  <td data-label="Aula">204</td>
+                  <td data-label="Horario">Jueves, 07:00–08:00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>AP5 · Consulta de disponibilidad de aulas</p>
+      </footer>
+    </div>
+  </body>
+</html>
