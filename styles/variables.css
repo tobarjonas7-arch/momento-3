@@ -1,30 +1,40 @@
 :root {
   color-scheme: light;
-  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  --font-family-base: "Inter", "Segoe UI", Arial, sans-serif;
 
-  --color-brand-900: #17324d;
-  --color-brand-700: #24577a;
-  --color-brand-500: #347ca5;
+  --color-brand-900: #1e1b4b;
+  --color-brand-700: #3730a3;
+  --color-brand-500: #4f46e5;
   --color-accent: #d97706;
-  --color-page: #f4f7fa;
+  --color-page: #f8fafc;
   --color-surface: #ffffff;
-  --color-surface-muted: #eaf0f5;
-  --color-text: #183044;
-  --color-text-muted: #526779;
-  --color-border: #cbd6df;
-  --color-focus: #7c3aed;
+  --color-surface-muted: #f1f5f9;
+  --color-surface-hover: #f8fafc;
+  --color-text: #1e293b;
+  --color-text-muted: #475569;
+  --color-text-on-brand: #ffffff;
+  --color-text-on-brand-muted: #dbeafe;
+  --color-border: #e2e8f0;
+  --color-focus: #4338ca;
+  --color-error: #b42318;
 
-  --color-status-free: #d9f2e5;
-  --color-status-free-text: #145a37;
-  --color-status-occupied: #fde6d7;
-  --color-status-occupied-text: #85350f;
-  --color-status-maintenance: #e8e1f4;
-  --color-status-maintenance-text: #503678;
+  --color-status-free: #dcfce7;
+  --color-status-free-hover: #86efac;
+  --color-status-free-text: #047857;
+  --color-status-occupied: #ffe4e6;
+  --color-status-occupied-hover: #fda4af;
+  --color-status-occupied-text: #be123c;
+  --color-status-maintenance: #fef3c7;
+  --color-status-maintenance-hover: #fcd34d;
+  --color-status-maintenance-text: #b45309;
 
   --font-size-sm: 0.875rem;
   --font-size-base: 1rem;
   --font-size-lg: 1.25rem;
   --font-size-xl: clamp(1.75rem, 3vw, 2.5rem);
+  --font-weight-normal: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
@@ -37,5 +47,5 @@
   --radius-sm: 0.375rem;
   --radius-md: 0.75rem;
   --radius-lg: 1rem;
-  --shadow-card: 0 0.25rem 1rem rgb(23 50 77 / 8%);
+  --shadow-card: 0 0.25rem 1rem rgb(30 27 75 / 8%);
 }

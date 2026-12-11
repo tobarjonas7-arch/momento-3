@@ -8,6 +8,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
+  font-family: var(--font-family-base);
   background: var(--color-page);
   color: var(--color-text);
   font-size: var(--font-size-base);
@@ -50,7 +51,7 @@ select:focus-visible {
   gap: var(--space-4);
   padding: var(--space-4) max(var(--space-4), calc((100vw - 1200px) / 2));
   background: var(--color-brand-900);
-  color: white;
+  color: var(--color-text-on-brand);
 }
 
 .brand {
@@ -62,7 +63,7 @@ select:focus-visible {
 
 .header-note {
   margin: 0;
-  color: #d9e7f1;
+  color: var(--color-text-on-brand-muted);
   font-size: var(--font-size-sm);
   text-align: right;
 }
@@ -187,14 +188,14 @@ button:disabled {
 }
 
 input:invalid:not(:placeholder-shown) {
-  border-color: #b42318;
+  border-color: var(--color-error);
 }
 
 .button {
   flex: 0 0 auto;
   border-color: var(--color-brand-700);
   background: var(--color-brand-700);
-  color: white;
+  color: var(--color-text-on-brand);
   cursor: pointer;
   font-weight: 700;
 }
@@ -341,7 +342,7 @@ input:invalid:not(:placeholder-shown) {
 }
 
 .course-table tbody tr:hover {
-  background: #f5f9fc;
+  background: var(--color-surface-hover);
 }
 
 .course-table tbody tr:last-child td {
@@ -352,7 +353,7 @@ input:invalid:not(:placeholder-shown) {
   grid-area: footer;
   padding: var(--space-6) max(var(--space-4), calc((100vw - 1200px) / 2));
   background: var(--color-brand-900);
-  color: #e8f0f6;
+  color: var(--color-text-on-brand);
   font-size: var(--font-size-sm);
 }
 
@@ -462,7 +463,6 @@ input:invalid:not(:placeholder-shown) {
   }
 
   .course-table,
-  .course-table tbody,
   .course-table tr,
   .course-table td {
     display: block;
@@ -479,13 +479,15 @@ input:invalid:not(:placeholder-shown) {
     clip-path: inset(50%);
   }
 
-  .course-table tbody {
+  .course-table .course-card-list {
     display: flex;
     flex-direction: column;
     gap: var(--space-3);
   }
 
-  .course-table tbody tr {
+  .course-table .course-card-list > tr {
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
